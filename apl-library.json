@@ -1,20 +1,20 @@
 {
-  "name": "pii_shield",
-  "package": "pii-shield",
-  "version": "1.0.0",
-  "title": "مكتبة pii_shield — مكتبة pii_shield للغة APL للغة APL",
-  "description": "مكتبة pii_shield للغة APL. كلمات عربية للغة APL تلف حزمة pii_shield.",
-  "entry": "pii_shield_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pii-shield"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pii_shield"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pii_shield"
+ "name": "pii_shield",
+ "package": "pii-shield",
+ "version": "1.0.0",
+ "title": "مكتبة pii_shield للغة APL",
+ "description": "مكتبة pii_shield للغة APL. كلمات عربية للغة APL تلف حزمة pii_shield.",
+ "entry": "pii_shield_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pii-shield"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pii_shield"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pii_shield"
 }
